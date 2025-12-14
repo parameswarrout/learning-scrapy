@@ -1,0 +1,6 @@
+scrapy
+itemadapter
+selenium
+scrapy-playwright
+playwright
+twisted

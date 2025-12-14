@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# Scrapy
+.scrapy/
+log/
+Data/
+
+# Project Specific
+proxies.json
+*.log
+
+# IDE
+.vscode/
+.idea/
